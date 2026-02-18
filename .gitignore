@@ -1,0 +1,3 @@
+.venv/
+dist/
+flask_dragdrop.egg-info/

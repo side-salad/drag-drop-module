@@ -1,0 +1,2 @@
+recursive-include dragdrop/templates *.html
+recursive-include dragdrop/static *
